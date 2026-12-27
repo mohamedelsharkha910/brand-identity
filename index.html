@@ -1,0 +1,236 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>هوية بصرية كاملة لمشروعك — دليل 6 صفحات + لوجو بكل المقاسات</title>
+<meta name="description" content="دليل هوية بصرية من 6 صفحات: لوجو، لوحة ألوان بأكواد HEX، خطان عربيان، ومحاكاة تغليف وكارت ولافتة. التسليم 48 ساعة، 250 جنيه لأول 3 طلبات.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2E1B12; --accent:#B76A3C; --cream:#F5ECE0; --olive:#6F7F5A;
+  --card:#FFFDFA; --line:#E4D6C4; --muted:#7A6455;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--cream);color:var(--ink);
+  font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.k{font-family:'Noto Kufi Arabic','IBM Plex Sans Arabic',sans-serif;line-height:1.35}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+.btn{
+  display:inline-block;background:var(--ink);color:#fff;text-decoration:none;
+  padding:14px 30px;border-radius:999px;font-weight:600;font-size:17px;
+  transition:transform .15s ease,background .15s ease;border:0;cursor:pointer;
+}
+.btn:hover{background:var(--accent);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+/* hero */
+header{padding:34px 0 10px}
+.top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:52px;height:52px;display:block}
+.brand .bn{font-family:'Noto Kufi Arabic',sans-serif;font-weight:700;font-size:19px}
+.brand .bs{font-size:12.5px;color:var(--muted);margin-top:-4px}
+.badge{
+  background:var(--olive);color:#fff;font-size:13.5px;font-weight:600;
+  padding:7px 15px;border-radius:999px;
+}
+.hero{padding:44px 0 18px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center}
+.hero h1{font-size:40px;margin:0 0 14px;font-weight:800;letter-spacing:-.3px}
+.hero p.lead{font-size:18.5px;color:var(--muted);margin:0 0 22px;max-width:34ch}
+.price-line{display:flex;align-items:baseline;gap:14px;margin:0 0 24px;flex-wrap:wrap}
+.price{font-family:'Noto Kufi Arabic',sans-serif;font-size:38px;font-weight:800;color:var(--accent)}
+.price small{font-size:16px;font-weight:600;color:var(--ink)}
+.old{color:var(--muted);text-decoration:line-through;font-size:19px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.meta{display:flex;gap:22px;margin-top:22px;flex-wrap:wrap;font-size:14.5px;color:var(--muted)}
+.meta b{color:var(--ink);font-weight:600}
+.hero-art{position:relative}
+.hero-art img{width:100%;border-radius:18px;box-shadow:0 18px 40px rgba(46,27,18,.18);display:block}
+/* sections */
+section{padding:56px 0}
+h2{font-size:29px;margin:0 0 8px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 30px;font-size:16.5px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px}
+.card .n{font-family:'Noto Kufi Arabic',sans-serif;color:var(--accent);font-weight:700;font-size:13px;letter-spacing:.06em}
+.card h3{font-size:17.5px;margin:6px 0 6px}
+.card p{margin:0;font-size:14.8px;color:var(--muted)}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.gallery img{width:100%;display:block}
+.gallery figcaption{font-size:13.5px;color:var(--muted);padding:10px 14px}
+/* price box */
+.offer{background:var(--ink);color:var(--cream);border-radius:22px;padding:38px 34px;display:grid;grid-template-columns:1fr auto;gap:26px;align-items:center}
+.offer h2{color:#fff;margin:0 0 6px}
+.offer p{margin:0;color:#E8D9C8;font-size:15.5px}
+.offer .big{font-family:'Noto Kufi Arabic',sans-serif;font-size:44px;font-weight:800;color:#fff;line-height:1.1}
+.offer .big span{font-size:17px;font-weight:600;color:#E8D9C8}
+.offer .btn{background:var(--accent)}
+.offer .btn:hover{background:#fff;color:var(--ink)}
+/* faq */
+.faq{display:grid;gap:12px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.q b{display:block;margin-bottom:4px;font-family:'Noto Kufi Arabic',sans-serif;font-size:16px}
+.q span{color:var(--muted);font-size:15px}
+/* order */
+.order{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:34px;text-align:center}
+.order p{color:var(--muted);max-width:56ch;margin:8px auto 22px;font-size:16px}
+footer{padding:30px 0 46px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;gap:26px}
+  .hero h1{font-size:31px}
+  .grid{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .offer{grid-template-columns:1fr;text-align:center}
+  .offer .big{font-size:38px}
+}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap top">
+    <div class="brand">
+      <img src="img/logo.png" alt="علامة سُمْرة">
+      <div>
+        <div class="bn">سُمْرة</div>
+        <div class="bs">هوية بصرية للمشاريع الصغيرة</div>
+      </div>
+    </div>
+    <div class="badge">عرض تعريفي لأول 3 طلبات</div>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <div>
+    <h1>هوية بصرية كاملة لمشروعك، جاهزة للطباعة والنشر</h1>
+    <p class="lead">دليل من 6 صفحات فيه اللوجو، لوحة الألوان بأكوادها، الخطوط العربية، ومحاكاة واقعية للتغليف والكارت واللافتة.</p>
+    <div class="price-line">
+      <div class="price">250 <small>جنيه</small></div>
+      <div class="old">400 جنيه</div>
+    </div>
+    <div class="cta-row">
+      <a class="btn" href="#order">اطلب الخدمة</a>
+      <a class="btn ghost" href="#works">شوف النموذج</a>
+    </div>
+    <div class="meta">
+      <div>التسليم: <b>48 ساعة</b></div>
+      <div>تعديلين <b>مجانًا</b></div>
+      <div>الألوان والخطوط <b>مجانية بالكامل</b></div>
+    </div>
+  </div>
+  <div class="hero-art">
+    <img src="img/slide1.jpg" alt="غلاف دليل الهوية البصرية لمحمصة سُمْرة">
+  </div>
+</div>
+
+<section id="works">
+  <div class="wrap">
+    <h2>إيه اللي بتاخده بالظبط</h2>
+    <p class="sub">كل حاجة مكتوبة ومحددة، مفيش كلام عام.</p>
+    <div class="grid">
+      <div class="card">
+        <div class="n">01</div>
+        <h3>لوجو مينيمال</h3>
+        <p>علامة واحدة مدموج فيها عنصرين من مشروعك، بخطوط حادة بدون تدرجات ولا ظلال، وتشتغل في الطباعة والتطريز والحفر.</p>
+      </div>
+      <div class="card">
+        <div class="n">02</div>
+        <h3>نسخة أبيض وأسود + قواعد استخدام</h3>
+        <p>النسخة الأحادية للفواتير والمستندات، مع المساحة الفارغة المطلوبة حول اللوجو، أصغر مقاس للطباعة، وقائمة الممنوعات.</p>
+      </div>
+      <div class="card">
+        <div class="n">03</div>
+        <h3>لوحة ألوان بأكواد HEX</h3>
+        <p>أربعة ألوان، كل لون بكوده وبنسب استخدامه، ومعاه سبب نفسي لاختياره وعلاقته بمجال مشروعك.</p>
+      </div>
+      <div class="card">
+        <div class="n">04</div>
+        <h3>خطان عربيان بأسباب الاختيار</h3>
+        <p>خط للعناوين وخط للنصوص، الاتنين مجانيين ومتاحين للاستخدام التجاري، فمش هتدفع اشتراك بعد كده.</p>
+      </div>
+      <div class="card">
+        <div class="n">05</div>
+        <h3>محاكاة واقعية للتطبيق</h3>
+        <p>اللوجو على كوب ورقي، كيس تغليف، كارت، ولافتة المحل، علشان تشوف الهوية شغالة قبل ما تطبع.</p>
+      </div>
+      <div class="card">
+        <div class="n">06</div>
+        <h3>ملفات اللوجو + ملف المصدر</h3>
+        <p>SVG فيكتور وPNG بخلفية شفافة (ملوّن، أسود، أبيض، ونسخة مع الاسم)، وملف المصدر اللي بيخلي أي مصمم يعدّل من غير ما يبدأ من الصفر.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>النموذج: محمصة قهوة مختصة «سُمْرة»</h2>
+    <p class="sub">دي الصفحات الستة كاملة، بنفس الشكل اللي بيوصلك.</p>
+    <div class="gallery">
+      <figure><img src="img/slide1.jpg" alt="صفحة الغلاف"><figcaption>1. الغلاف باسم المشروع</figcaption></figure>
+      <figure><img src="img/slide2.jpg" alt="صفحة اللوجو"><figcaption>2. اللوجو + نسخة أبيض وأسود + قواعد الاستخدام</figcaption></figure>
+      <figure><img src="img/slide3.jpg" alt="صفحة الألوان"><figcaption>3. لوحة الألوان بأكواد HEX وسبب كل لون</figcaption></figure>
+      <figure><img src="img/slide4.jpg" alt="صفحة الخطوط"><figcaption>4. الخطان المعتمدان وأسباب اختيارهم</figcaption></figure>
+      <figure><img src="img/slide5.jpg" alt="محاكاة التغليف"><figcaption>5. محاكاة: كوب، كيس، كارت</figcaption></figure>
+      <figure><img src="img/slide6.jpg" alt="محاكاة اللافتة"><figcaption>6. محاكاة: لافتة المحل</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <h2>السعر والتسليم</h2>
+        <p>250 جنيه لأول 3 طلبات، وبعدها 400 جنيه. التسليم خلال 48 ساعة من استلام تفاصيل المشروع، ومعاك تعديلين مجانيين على الاسم والألوان.</p>
+      </div>
+      <div>
+        <div class="big">250 <span>جنيه</span></div>
+        <div style="margin-top:14px"><a class="btn" href="#order">اطلب الخدمة</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>أسئلة بتتكرر</h2>
+    <p class="sub">لو سؤالك مش هنا، ابعته وأنا أرد عليه.</p>
+    <div class="faq">
+      <div class="q"><b>الملفات جاهزة للطباعة؟</b><span>أيوه. اللوجو SVG فيكتور بيكبر لأي مقاس من غير ما يتكسر، والـPNG بخلفية شفافة، والدليل نفسه PDF بمقاس عرض تقديمي يفتح على أي جهاز.</span></div>
+      <div class="q"><b>هل الخطوط بفلوس؟</b><span>لأ. كل الخطوط المستخدمة مجانية ومتاحة للاستخدام التجاري، ومكتوب في الدليل اسمها ورابطها.</span></div>
+      <div class="q"><b>أقدر أعدّل بعد التسليم؟</b><span>معاك تعديلين مجانيين على الاسم والألوان. أي تغيير في الفكرة نفسها بيتحسب طلب جديد، وأقولهولك السعر قبل ما أبدأ.</span></div>
+      <div class="q"><b>بتشتغل على أي مجال؟</b><span>أي مشروع صغير: كافيه ومحمصة، براند ملابس، شحن وتوصيل، عيادة، متجر أونلاين، أو خدمة محلية.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" style="padding-top:0">
+  <div class="wrap">
+    <div class="order">
+      <h2>اطلب الخدمة</h2>
+      <p>ابعت رسالة فيها اسم المشروع ومجاله ولون بتحبه، وأنا أرد عليك بتفاصيل الشغل وميعاد التسليم. التواصل من خلال رسائل الصفحة اللي وصلك منها اللينك ده.</p>
+      <a class="btn" href="#top">اطلب الآن</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>سُمْرة — هوية بصرية للمشاريع الصغيرة</div>
+    <div>كل الألوان والخطوط المستخدمة مجانية ومتاحة للاستخدام التجاري</div>
+  </div>
+</footer>
+
+</body>
+</html>
